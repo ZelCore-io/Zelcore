@@ -1,10 +1,11 @@
 {
-  "version": "8.43.0",
+  "version": "8.43.1",
   "codename": "Sends & Retired Chains",
   "info": [
-    "Version 8.43.0 makes Zcash sends and swap deposits clearer before you confirm, keeps an amount typed after Max, and adds notices for AXE, Blast, Clore, ILCoin and NEO Legacy."
+    "Version 8.43.1 makes ZEC sends work again after Zcash's NU8 network upgrade, on top of 8.43.0, which made Zcash sends and swap deposits clearer before you confirm, kept an amount typed after Max, and added notices for AXE, Blast, Clore, ILCoin and NEO Legacy."
   ],
   "bugs": [
+    "Zcash: ZEC sends work again after Zcash's NU8 network upgrade at block 3,685,000.",
     "AXE: ZelCore marks AXE as no longer maintained. You can still send your AXE out.",
     "Blast: The Blast network has shut down. Sending, balance updates and history updates are off for ETH on Blast and its tokens, and the history you already have stays. A notice explains what Blast announced and says you can export your private key.",
     "Clore: The Clore proof-of-work chain has ended, and its claim window closed in February 2026. Sending is off, and the notice links Clore's migration page. The Clore ERC-20 token carries no claim notice.",
