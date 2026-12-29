@@ -1,6 +1,14 @@
 
 # Changelog
 
+## [8.43.1] – Sends & Retired Chains
+
+Version 8.43.1 makes ZEC sends work again after Zcash's NU8 network upgrade.
+
+### Fixed
+
+- **Zcash:** ZEC sends work again after Zcash's NU8 network upgrade at block 3,685,000.
+
 ## [8.43.0] – Sends & Retired Chains
 
 Version 8.43.0 makes Zcash sends and swap deposits clearer before you confirm, keeps an amount typed after Max, and adds notices for AXE, Blast, Clore, ILCoin and NEO Legacy.
